@@ -1,68 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://magok-karaoke-note.nurse-kyujin.online/blog.html</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://magok-karaoke-note.nurse-kyujin.online/</loc>
+    <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/compare-002-1o4jw8s.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260719-0105.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260719-0109.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260719-0112.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260719-0117.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260719-0118.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260721-0296.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260721-0297.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/gemini-coverage-20260722-0073.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/qa-001-1o4jw8s.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://magok-karaoke-note.nurse-kyujin.online/posts/review-002.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
 </urlset>

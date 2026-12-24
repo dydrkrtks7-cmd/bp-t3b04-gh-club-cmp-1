@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://magok-karaoke-note.nurse-kyujin.online/sitemap.xml
 Sitemap: https://magok-karaoke-note.nurse-kyujin.online/sitemap-pages.xml
-

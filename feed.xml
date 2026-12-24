@@ -1,40 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://magok-karaoke-note.nurse-kyujin.online/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title><![CDATA[클럽]]></title>
-  <link>https://magok-karaoke-note.nurse-kyujin.online/</link>
-  <description><![CDATA[클럽 - 공항 클럽 비교 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 21:17:26 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 21:17:26 GMT</lastBuildDate>
+  <title><![CDATA[마곡 마곡 노래방 가격 정보]]></title>
+  <link>https://magok-karaoke-note.nurse-kyujin.online</link>
+  <description><![CDATA[마곡 노래방 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 12:25:10 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 12:25:10 GMT</lastBuildDate>
   <atom:link href="https://magok-karaoke-note.nurse-kyujin.online/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[공항 클럽 비교 vs 공항 클럽 비교 비교 — 어디가 더 좋을까? 비교 분석]]></title>
-      <link>https://magok-karaoke-note.nurse-kyujin.online/posts/compare-002-1o4jw8s.html</link>
-      <guid isPermaLink="true">https://magok-karaoke-note.nurse-kyujin.online/posts/compare-002-1o4jw8s.html</guid>
-      <description><![CDATA[공항 주변에서 여가 시간을 보내기 위해 클럽이나 라운지 시설을 찾는 여행객들이 늘어나고 있습니다. 공항 클럽 비교는 단순히 시설의 규모를 확인하는 것을 넘어 자신의 여행 스타일과 얼마나 잘 어우러지는지를 파악하는 과정입니다. 비행기 탑승 전까지의 귀중한 시간을 어떻게 활용할 것인지 고민하는 것은 여행의 질을 결정하는 중요한 요소가 되기도 합니다.]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    
-    
-    
-    
-    <item>
-      <title><![CDATA[공항 클럽 비교의 높은 평가와 낮은 평가는 왜일까]]></title>
-      <link>https://magok-karaoke-note.nurse-kyujin.online/posts/qa-001-1o4jw8s.html</link>
-      <guid isPermaLink="true">https://magok-karaoke-note.nurse-kyujin.online/posts/qa-001-1o4jw8s.html</guid>
-      <description><![CDATA[아, 진짜... 룸 단위 서비스업에서 가격대별 원가 구조와 마진율 분포를 이해하는 것은 상당히 복잡합니다. 특히, 가게마다 다르고 지역 상황에 따라 결과도 달라집니다. 그래서 이런 맥락에서 공항 클럽의 평가가 상반된 이유를 파헤쳐볼 필요가 있습니다. ### 소제목###]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    <item>
-      <title><![CDATA[유니콘 꿈과 라운지 접근권의 공통점: 편집자가 잘라낸 3 가지 진실]]></title>
-      <link>https://magok-karaoke-note.nurse-kyujin.online/posts/review-002.html</link>
-      <guid isPermaLink="true">https://magok-karaoke-note.nurse-kyujin.online/posts/review-002.html</guid>
-      <description><![CDATA[형님, 편집실이라는 곳은 마치 최고급 공항 라운지 같아. 겉보기엔 편안해 보이지만, 실제로는 누가 들어오고 누가 잘려나갈지 냉정하게 판단하는 장소지. 내가 1992 년 디렉터스 컷 당시 워크스테이션에서 목격한 건, 리들리 스콧이 처음엔 유니콘 꿈을 '불필요한 오버'라고]]></description>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[마곡 마곡 노래방 가격 정보 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://magok-karaoke-note.nurse-kyujin.online/</link>
+      <guid isPermaLink="true">https://magok-karaoke-note.nurse-kyujin.online/</guid>
+      <description><![CDATA[마곡 노래방 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 12:25:10 GMT</pubDate>
     </item>
 </channel>
 </rss>
